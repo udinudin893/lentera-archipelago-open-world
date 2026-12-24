@@ -1,0 +1,15 @@
+/* Lentera Archipelago page frame: the canvas is the whole game. */
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #10222e; }
+body {
+  display: grid; place-items: center; min-height: 100vh; overflow: hidden;
+  font-family: Georgia, "Times New Roman", serif; color: #f6e7c8;
+  background: radial-gradient(120% 90% at 50% 0%, #1d4356 0%, #10222e 58%, #08161f 100%);
+}
+#stage { position: relative; width: min(100vw, calc(100vh * 16 / 9)); }
+#game {
+  display: block; width: 100%; aspect-ratio: 16 / 9; height: auto;
+  background: #79b5c4; border-radius: 6px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 3px #3a2c1c, 0 0 0 6px #c9a45c;
+}
+#fallback { position: absolute; inset: auto 12px 8px 12px; margin: 0; font-size: 13px; opacity: .0; pointer-events: none; }
